@@ -3,7 +3,7 @@
 Computer Engineering student at **FIUBA (Universidad de Buenos Aires)** focused on **Data Analytics, Python, and AI Automation**. I enjoy building solid software foundations—from low-level systems and data structures to automated workflows.
 
 - 🎯 **Currently focused on:** Data analysis, Python scripting, and building AI automation agents.
-- 🌱 **Currently building:** An automated weather-monitoring AI agent using Python, APIs, and GitHub Actions.
+- 🌱 **Currently building:** An automated weather-monitoring AI agent using Python and APIs.
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/valentina-martel-14a070205/) · [valentinamartel05@gmail.com](mailto:valentinamartel05@gmail.com)
 
 ---
